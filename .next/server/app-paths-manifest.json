@@ -1,0 +1,6 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/(marketing)/nails/page": "app/(marketing)/nails/page.js",
+  "/(marketing)/landing/page": "app/(marketing)/landing/page.js"
+}
